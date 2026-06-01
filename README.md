@@ -46,7 +46,7 @@ This game features a vintage terminal-style interface where players compete to s
 1. Open your terminal or command prompt.
 2. Navigate to the project directory:
    ```bash
-   cd "/Volumes/TOSHIBA MQ0/Projects/Python programs"
+   cd "ping-pong"
    ```
 3. Run the game using python:
    ```bash
